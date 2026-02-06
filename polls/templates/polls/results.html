@@ -1,0 +1,16 @@
+{% load static %}
+<head>
+    <link rel="stylesheet" href="{% static 'polls/style.css' %}">
+    <title>Опросик</title>
+    
+<h1>{{ question.question_text }}</h1>
+    <ul>
+    {% for choice in question.choice_set.all %}
+    <li>{{ choice.choice_text }} -- {{ choice.votes }} vote{{ choice.votes|pluralize }}</li>
+    {% endfor %}
+    </ul>
+    <a href="{% url 'polls:detail' question.id %}">Ответить снова?</a>
+    <br>
+    <a href="{% url 'polls:index'%}"> </n> Вернуться на главную</a>
+</head>
+

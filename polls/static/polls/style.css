@@ -1,0 +1,54 @@
+li a {
+    color: white;
+    font-size: 30px;
+}
+
+
+body {
+    background: rgb(42, 13, 13) url("images/background.jpg") no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+}
+
+form {
+    color: white;
+    max-width: 420px; 
+    margin: 0 auto; 
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    transform: translateY(300px);
+    font-size: 30px;
+  }
+  
+
+  input, textarea, button {
+    padding: 10px; 
+    margin: 10 10 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    color: black; 
+
+  }
+
+ul  {
+  color: white;
+  font-size: 30px;
+
+}
+
+a {
+    color: white
+}
+
+h1
+    {
+        color: white
+    }
+
+
+link
+    {
+      font-size: 30px;
+
+    }
